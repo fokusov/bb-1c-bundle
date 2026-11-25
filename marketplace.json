@@ -1,0 +1,74 @@
+{
+  "$schema": "https://getbb.app/schemas/marketplace.schema.json",
+  "schemaVersion": 1,
+  "name": "bb-1c-bundle",
+  "displayName": "BB для разработки 1С",
+  "description": "Совместимые компоненты для работы с проектами 1С в BB.",
+  "plugins": [
+    {
+      "id": "1c-properties",
+      "displayName": "1С",
+      "description": "Параметры проектов, редактор BSL, операции платформы и настройка BSL Flow.",
+      "icon": "Database",
+      "author": { "name": "fokusov", "github": "fokusov" },
+      "source": {
+        "git": {
+          "url": "https://github.com/fokusov/bb-plugin-1c-properties.git",
+          "ref": "v0.1.0"
+        }
+      }
+    },
+    {
+      "id": "bb-unica",
+      "displayName": "Unica",
+      "description": "Инструменты Unica, диагностика MCP и отладка 1С в выбранном рабочем окружении BB.",
+      "icon": "Database",
+      "author": { "name": "fokusov", "github": "fokusov" },
+      "source": {
+        "git": {
+          "url": "https://github.com/fokusov/bb-plugin-unica.git",
+          "ref": "v0.1.0"
+        }
+      }
+    },
+    {
+      "id": "openspec-bsl-flow",
+      "displayName": "OpenSpec BSL Flow",
+      "description": "Просмотр спецификаций, результатов проверок и стадий BSL Flow в рабочем окружении треда.",
+      "icon": "ListTodo",
+      "author": { "name": "fokusov", "github": "fokusov" },
+      "source": {
+        "git": {
+          "url": "https://github.com/fokusov/bb-openspec-bsl-flow.git",
+          "ref": "v0.6.2"
+        }
+      }
+    },
+    {
+      "id": "session-overview",
+      "displayName": "Проекты и сессия",
+      "description": "Дашборд разработчика 1С и панели треда: карточки проектов, календарь активности, треды, расход и качество.",
+      "icon": "Layers",
+      "author": { "name": "fokusov", "github": "fokusov" },
+      "source": {
+        "git": {
+          "url": "https://github.com/fokusov/bb-plugin-session-overview.git",
+          "ref": "v0.2.2"
+        }
+      }
+    },
+    {
+      "id": "memory-reflection",
+      "displayName": "Memory Reflection",
+      "description": "Очередь рефлексии потоков и проверка уроков перед записью в BB Memory.",
+      "icon": "Brain",
+      "author": { "name": "fokusov", "github": "fokusov" },
+      "source": {
+        "git": {
+          "url": "https://github.com/fokusov/bb-plugin-memory-reflection.git",
+          "ref": "v0.2.1"
+        }
+      }
+    }
+  ]
+}
