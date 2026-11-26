@@ -4,11 +4,11 @@
 
 | Компонент | Тег | Что проверено |
 | --- | --- | --- |
-| [1c-properties](https://github.com/fokusov/bb-plugin-1c-properties/releases/tag/v0.1.1) | v0.1.1 | Панель проекта, встроенный редактор, настройка Council и карточка готовности первого запуска. Карточка и маршрутизация проверены на локальном кандидате выпуска. |
+| [1c-properties](https://github.com/fokusov/bb-plugin-1c-properties/releases/tag/v0.1.2) | v0.1.2 | Панель проекта, редактор, Council, готовность первого запуска и импорт отчётов BSL LS и АПК для выбранного worktree. |
 | [bb-unica](https://github.com/fokusov/bb-plugin-unica/releases/tag/v0.1.0) | v0.1.0 | Рантайм Unica 0.16.0, чтение двух worktree, отложенный план сборки и отладка тестовой базы. |
 | [OpenSpec BSL Flow](https://github.com/fokusov/bb-openspec-bsl-flow/releases/tag/v0.6.2) | v0.6.2 | Каталог изменений и просмотр стадий Managed. OpenSpec CLI 2.1.0 использован в настольном пилоте. |
 | [Memory Reflection](https://github.com/fokusov/bb-plugin-memory-reflection/tree/v0.2.1) | v0.2.1 | Фоновая обработка выключена при установке. Проверены ручная запись урока и поиск через BB Memory. |
-| [Session Overview](https://github.com/fokusov/bb-plugin-session-overview/releases/tag/v0.2.2) | v0.2.2, опционально | Дашборд проектов, квоты в панели «Сессия» и вкладка «Агенты». Денежный остаток доступен, когда его сообщает провайдер. |
+| [Session Overview](https://github.com/fokusov/bb-plugin-session-overview/releases/tag/v0.2.3) | v0.2.3, опционально | Дашборд проектов, квоты, вкладка «Агенты», диагностика и сравнение подтверждённой ревизии базы с выбранным worktree. |
 | [BSL Flow Core](https://github.com/fokusov/bsl-flow) | 0.9.0-dev.1, bcdf44c на предыдущем пилоте | Bootstrap проекта и подключение навыков. Обычная установка следит за актуальным коммитом main. |
 
 ## Установка предварительного каталога
